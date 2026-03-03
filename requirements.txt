@@ -1,0 +1,6 @@
+crewai
+langchain
+langchain-groq
+groq
+python-dotenv
+pydantic
